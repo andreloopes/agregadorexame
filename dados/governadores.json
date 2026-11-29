@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-28",
+  "atualizado_em": "2026-11-29",
   "estados": {
     "AC": {
       "uf": "AC",
@@ -1581,6 +1581,84 @@
       "fonte": "Wikipédia em português — pesquisas estaduais de 2026",
       "fonte_url": "https://pt.wikipedia.org/wiki/Rede_Amaz%C3%B4nica_Porto_Velho"
     },
+    "RR": {
+      "uf": "RR",
+      "estado": "Roraima",
+      "cenario": "Governador · 1º turno",
+      "corte": "2026-10-03",
+      "pesquisas_no_calculo": 13,
+      "metodologia": "Média ponderada por recência e tamanho da amostra; cenários incompatíveis não são misturados.",
+      "candidatos": [
+        {
+          "nome": "Arthur Henrique",
+          "partido": "PL",
+          "media": 59.5,
+          "ic_min": 56.7,
+          "ic_max": 62.3,
+          "pesquisas": 13
+        },
+        {
+          "nome": "Soldado Sampaio",
+          "partido": "Republicanos",
+          "media": 31.3,
+          "ic_min": 28.6,
+          "ic_max": 34,
+          "pesquisas": 13
+        }
+      ],
+      "ultimas_pesquisas": [
+        {
+          "instituto": "Rede Amazônica / Quaest",
+          "coleta": "2026-10-03",
+          "amostra": 1800,
+          "margem": 2,
+          "tse": "",
+          "fonte_url": "https://pt.wikipedia.org/wiki/Rede_Amaz%C3%B4nica_Boa_Vista"
+        },
+        {
+          "instituto": "Inope",
+          "coleta": "2026-10-02",
+          "amostra": 1079,
+          "margem": 2.98,
+          "tse": "",
+          "fonte_url": "#cite_note-:7-15"
+        },
+        {
+          "instituto": "AtlasIntel",
+          "coleta": "2026-10-02",
+          "amostra": 869,
+          "margem": 3,
+          "tse": "",
+          "fonte_url": "https://pt.wikipedia.org/wiki/AtlasIntel"
+        },
+        {
+          "instituto": "Eficaz",
+          "coleta": "2026-09-27",
+          "amostra": 1304,
+          "margem": 3,
+          "tse": "",
+          "fonte_url": "#cite_note-:5-19"
+        },
+        {
+          "instituto": "Veritá",
+          "coleta": "2026-09-25",
+          "amostra": 1030,
+          "margem": 3.5,
+          "tse": "",
+          "fonte_url": "https://pt.wikipedia.org/wiki/Instituto_Verit%C3%A1"
+        },
+        {
+          "instituto": "Rede Amazônica / Quaest",
+          "coleta": "2026-09-24",
+          "amostra": 804,
+          "margem": 3,
+          "tse": "",
+          "fonte_url": "https://pt.wikipedia.org/wiki/Rede_Amaz%C3%B4nica_Boa_Vista"
+        }
+      ],
+      "fonte": "Wikipédia em português — pesquisas estaduais de 2026",
+      "fonte_url": "https://pt.wikipedia.org/wiki/Rede_Amaz%C3%B4nica_Boa_Vista"
+    },
     "SE": {
       "uf": "SE",
       "estado": "Sergipe",
@@ -1755,7 +1833,7 @@
     }
   },
   "cobertura": {
-    "com_agregado": 20,
+    "com_agregado": 21,
     "total_ufs": 27
   },
   "metodologia": "Cada estado é calculado separadamente. Pesquisas recentes e amostras maiores recebem mais peso; cenários incompatíveis não são misturados."
