@@ -1,10 +1,110 @@
 {
-  "atualizado_em": "2026-12-06T19:15:04.482Z",
+  "atualizado_em": "2026-12-08T00:28:33.903Z",
   "fonte": "https://pt.wikipedia.org/wiki/Pesquisas_de_opini%C3%A3o_para_a_elei%C3%A7%C3%A3o_presidencial_no_Brasil_em_2026",
   "revisao_mediawiki": null,
-  "total_extraido": 414,
+  "total_extraido": 418,
   "observacao": "Compilação automatizada de tabelas públicas. Antes de publicar uma informação específica, confira a pesquisa original.",
   "pesquisas": [
+    {
+      "institute": "Ipsos-Ipec",
+      "collection_date": "2026-12-08",
+      "sample_size": 2000,
+      "margin_error": 2,
+      "tse_registration": "",
+      "source_url": "https://pt.wikipedia.org/wiki/Pesquisas_de_opini%C3%A3o_para_a_elei%C3%A7%C3%A3o_presidencial_no_Brasil_em_2026#cite_note-323",
+      "month_section": "Março",
+      "candidates": {
+        "Michelle Bolsonaro": 23,
+        "Lula": 38,
+        "Ratinho Júnior": 8,
+        "Romeu Zema": 4,
+        "Ronaldo Caiado": 5
+      },
+      "parties": {
+        "Michelle Bolsonaro": "PL",
+        "Lula": "PT",
+        "Ratinho Júnior": "PSD",
+        "Romeu Zema": "Novo",
+        "Ronaldo Caiado": "PSD"
+      },
+      "others": null,
+      "undecided": 21
+    },
+    {
+      "institute": "Ipsos-Ipec",
+      "collection_date": "2026-12-08",
+      "sample_size": 2000,
+      "margin_error": 2,
+      "tse_registration": "",
+      "source_url": "https://pt.wikipedia.org/wiki/Pesquisas_de_opini%C3%A3o_para_a_elei%C3%A7%C3%A3o_presidencial_no_Brasil_em_2026#cite_note-323",
+      "month_section": "Março",
+      "candidates": {
+        "Eduardo": 18,
+        "Lula": 38,
+        "Ratinho Júnior": 9,
+        "Romeu Zema": 5,
+        "Ronaldo Caiado": 7
+      },
+      "parties": {
+        "Eduardo": "",
+        "Lula": "PT",
+        "Ratinho Júnior": "PSD",
+        "Romeu Zema": "Novo",
+        "Ronaldo Caiado": "PSD"
+      },
+      "others": null,
+      "undecided": 23
+    },
+    {
+      "institute": "Ipsos-Ipec",
+      "collection_date": "2026-12-08",
+      "sample_size": 2000,
+      "margin_error": 2,
+      "tse_registration": "",
+      "source_url": "https://pt.wikipedia.org/wiki/Pesquisas_de_opini%C3%A3o_para_a_elei%C3%A7%C3%A3o_presidencial_no_Brasil_em_2026#cite_note-323",
+      "month_section": "Março",
+      "candidates": {
+        "Flávio Bolsonaro": 19,
+        "Lula": 38,
+        "Ratinho Júnior": 9,
+        "Romeu Zema": 5,
+        "Ronaldo Caiado": 7
+      },
+      "parties": {
+        "Flávio Bolsonaro": "PL",
+        "Lula": "PT",
+        "Ratinho Júnior": "PSD",
+        "Romeu Zema": "Novo",
+        "Ronaldo Caiado": "PSD"
+      },
+      "others": null,
+      "undecided": 23
+    },
+    {
+      "institute": "Ipsos-Ipec",
+      "collection_date": "2026-12-08",
+      "sample_size": 2000,
+      "margin_error": 2,
+      "tse_registration": "",
+      "source_url": "https://pt.wikipedia.org/wiki/Pesquisas_de_opini%C3%A3o_para_a_elei%C3%A7%C3%A3o_presidencial_no_Brasil_em_2026#cite_note-323",
+      "month_section": "Março",
+      "candidates": {
+        "Tarcísio de Freitas": 17,
+        "Lula": 38,
+        "Ratinho Júnior": 9,
+        "Romeu Zema": 3,
+        "Ronaldo Caiado": 5
+      },
+      "parties": {
+        "Tarcísio de Freitas": "Republicanos",
+        "Lula": "PT",
+        "Ratinho Júnior": "PSD",
+        "Romeu Zema": "Novo",
+        "Ronaldo Caiado": "PSD"
+      },
+      "others": null,
+      "undecided": 27
+    },
     {
       "institute": "Datafolha",
       "collection_date": "2026-12-04",
