@@ -1,10 +1,150 @@
 {
-  "atualizado_em": "2026-12-08T22:20:31.386Z",
+  "atualizado_em": "2026-12-10T01:27:21.999Z",
   "fonte": "https://pt.wikipedia.org/wiki/Pesquisas_de_opini%C3%A3o_para_a_elei%C3%A7%C3%A3o_presidencial_no_Brasil_em_2026",
   "revisao_mediawiki": null,
-  "total_extraido": 418,
+  "total_extraido": 424,
   "observacao": "Compilação automatizada de tabelas públicas. Antes de publicar uma informação específica, confira a pesquisa original.",
   "pesquisas": [
+    {
+      "institute": "Gerp",
+      "collection_date": "2026-12-10",
+      "sample_size": 2000,
+      "margin_error": 2.24,
+      "tse_registration": "",
+      "source_url": "https://pt.wikipedia.org/wiki/Pesquisas_de_opini%C3%A3o_para_a_elei%C3%A7%C3%A3o_presidencial_no_Brasil_em_2026#cite_note-:36-322",
+      "month_section": "Março",
+      "candidates": {
+        "Flávio Bolsonaro": 25,
+        "Lula": 34,
+        "Ratinho Júnior": 8,
+        "Romeu Zema": 4,
+        "Gomes": 7,
+        "Ronaldo Caiado": 6
+      },
+      "parties": {
+        "Flávio Bolsonaro": "PL",
+        "Lula": "PT",
+        "Ratinho Júnior": "PSD",
+        "Romeu Zema": "Novo",
+        "Gomes": "",
+        "Ronaldo Caiado": "PSD"
+      },
+      "others": 4,
+      "undecided": 11
+    },
+    {
+      "institute": "Apex/Futura",
+      "collection_date": "2026-12-09",
+      "sample_size": 2001,
+      "margin_error": 2,
+      "tse_registration": "",
+      "source_url": "https://pt.wikipedia.org/wiki/Pesquisas_de_opini%C3%A3o_para_a_elei%C3%A7%C3%A3o_presidencial_no_Brasil_em_2026#cite_note-:37-321",
+      "month_section": "Março",
+      "candidates": {
+        "Michelle Bolsonaro": 36.2,
+        "Lula": 38.4,
+        "Ronaldo Caiado": 13.1
+      },
+      "parties": {
+        "Michelle Bolsonaro": "PL",
+        "Lula": "PT",
+        "Ronaldo Caiado": "PSD"
+      },
+      "others": null,
+      "undecided": 12.3
+    },
+    {
+      "institute": "Apex/Futura",
+      "collection_date": "2026-12-09",
+      "sample_size": 2001,
+      "margin_error": 2,
+      "tse_registration": "",
+      "source_url": "https://pt.wikipedia.org/wiki/Pesquisas_de_opini%C3%A3o_para_a_elei%C3%A7%C3%A3o_presidencial_no_Brasil_em_2026#cite_note-:37-321",
+      "month_section": "Março",
+      "candidates": {
+        "Flávio Bolsonaro": 29.6,
+        "Lula": 37.3,
+        "Romeu Zema": 9.1,
+        "Ronaldo Caiado": 10
+      },
+      "parties": {
+        "Flávio Bolsonaro": "PL",
+        "Lula": "PT",
+        "Romeu Zema": "Novo",
+        "Ronaldo Caiado": "PSD"
+      },
+      "others": null,
+      "undecided": 14.1
+    },
+    {
+      "institute": "Apex/Futura",
+      "collection_date": "2026-12-09",
+      "sample_size": 2001,
+      "margin_error": 2,
+      "tse_registration": "",
+      "source_url": "https://pt.wikipedia.org/wiki/Pesquisas_de_opini%C3%A3o_para_a_elei%C3%A7%C3%A3o_presidencial_no_Brasil_em_2026#cite_note-:37-321",
+      "month_section": "Março",
+      "candidates": {
+        "Flávio Bolsonaro": 29.3,
+        "Lula": 35.3,
+        "Ratinho Júnior": 12.5,
+        "Ronaldo Caiado": 9.2
+      },
+      "parties": {
+        "Flávio Bolsonaro": "PL",
+        "Lula": "PT",
+        "Ratinho Júnior": "PSD",
+        "Ronaldo Caiado": "PSD"
+      },
+      "others": null,
+      "undecided": 13.7
+    },
+    {
+      "institute": "Apex/Futura",
+      "collection_date": "2026-12-09",
+      "sample_size": 2001,
+      "margin_error": 2,
+      "tse_registration": "",
+      "source_url": "https://pt.wikipedia.org/wiki/Pesquisas_de_opini%C3%A3o_para_a_elei%C3%A7%C3%A3o_presidencial_no_Brasil_em_2026#cite_note-:37-321",
+      "month_section": "Março",
+      "candidates": {
+        "Tarcísio de Freitas": 34.4,
+        "Lula": 35.9,
+        "Ronaldo Caiado": 10.5
+      },
+      "parties": {
+        "Tarcísio de Freitas": "Republicanos",
+        "Lula": "PT",
+        "Ronaldo Caiado": "PSD"
+      },
+      "others": null,
+      "undecided": 19.1
+    },
+    {
+      "institute": "Apex/Futura",
+      "collection_date": "2026-12-09",
+      "sample_size": 2001,
+      "margin_error": 2,
+      "tse_registration": "",
+      "source_url": "https://pt.wikipedia.org/wiki/Pesquisas_de_opini%C3%A3o_para_a_elei%C3%A7%C3%A3o_presidencial_no_Brasil_em_2026#cite_note-:37-321",
+      "month_section": "Março",
+      "candidates": {
+        "Tarcísio de Freitas": 25.6,
+        "Lula": 34.8,
+        "Ratinho Júnior": 8.8,
+        "Romeu Zema": 4.2,
+        "Ronaldo Caiado": 4.6
+      },
+      "parties": {
+        "Tarcísio de Freitas": "Republicanos",
+        "Lula": "PT",
+        "Ratinho Júnior": "PSD",
+        "Romeu Zema": "Novo",
+        "Ronaldo Caiado": "PSD"
+      },
+      "others": null,
+      "undecided": 22
+    },
     {
       "institute": "Ipsos-Ipec",
       "collection_date": "2026-12-08",
