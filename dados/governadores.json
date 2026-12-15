@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-14",
+  "atualizado_em": "2026-12-15",
   "estados": {
     "AC": {
       "uf": "AC",
@@ -1749,43 +1749,43 @@
       "uf": "TO",
       "estado": "Tocantins",
       "cenario": "Governador · 1º turno",
-      "corte": "2026-10-01",
+      "corte": "2026-10-03",
       "pesquisas_no_calculo": 20,
       "metodologia": "Média ponderada por recência e tamanho da amostra; cenários incompatíveis não são misturados.",
       "candidatos": [
         {
           "nome": "Professora Dorinha",
-          "partido": "",
-          "media": 38.2,
-          "ic_min": 36.5,
-          "ic_max": 39.9,
+          "partido": "UNIÃO",
+          "media": 39.1,
+          "ic_min": 37.4,
+          "ic_max": 40.9,
           "pesquisas": 20
         },
         {
           "nome": "Laurez Moreira",
-          "partido": "",
-          "media": 7.6,
-          "ic_min": 6.9,
-          "ic_max": 8.4,
-          "pesquisas": 20
-        },
-        {
-          "nome": "Ataídes Oliveira",
-          "partido": "",
-          "media": 4.9,
-          "ic_min": 4,
-          "ic_max": 5.7,
+          "partido": "PSD",
+          "media": 7.8,
+          "ic_min": 7.1,
+          "ic_max": 8.6,
           "pesquisas": 20
         }
       ],
       "ultimas_pesquisas": [
         {
-          "instituto": "Paraná Pesquisas",
+          "instituto": "TV Anhanguera / Quaest",
+          "coleta": "2026-10-03",
+          "amostra": 1800,
+          "margem": 2,
+          "tse": "",
+          "fonte_url": "https://pt.wikipedia.org/wiki/TV_Anhanguera_Palmas"
+        },
+        {
+          "instituto": "Fieto-TV Jovem/ Paraná Pesquisas",
           "coleta": "2026-10-01",
           "amostra": 1504,
           "margem": 2.6,
           "tse": "",
-          "fonte_url": "#cite_note-17"
+          "fonte_url": "https://pt.wikipedia.org/wiki/Paran%C3%A1_Pesquisas"
         },
         {
           "instituto": "Real Time Big Data",
@@ -1793,7 +1793,15 @@
           "amostra": 1600,
           "margem": 2,
           "tse": "",
-          "fonte_url": "#cite_note-:17-19"
+          "fonte_url": "#cite_note-:17-20"
+        },
+        {
+          "instituto": "Veritá",
+          "coleta": "2026-09-25",
+          "amostra": 1220,
+          "margem": 3,
+          "tse": "",
+          "fonte_url": "https://pt.wikipedia.org/wiki/Instituto_Verit%C3%A1"
         },
         {
           "instituto": "Real Time Big Data",
@@ -1801,35 +1809,19 @@
           "amostra": 1600,
           "margem": 2,
           "tse": "",
-          "fonte_url": "#cite_note-:16-23"
+          "fonte_url": "#cite_note-:16-24"
         },
         {
-          "instituto": "Correio do Povo",
+          "instituto": "Auto Posto Jalapão I/ Correio do Povo",
           "coleta": "2026-09-24",
           "amostra": 1600,
           "margem": 2.5,
           "tse": "",
-          "fonte_url": "#cite_note-25"
-        },
-        {
-          "instituto": "Quaest",
-          "coleta": "2026-09-22",
-          "amostra": 804,
-          "margem": 3,
-          "tse": "",
-          "fonte_url": "#cite_note-:15-27"
-        },
-        {
-          "instituto": "Paraná Pesquisas",
-          "coleta": "2026-09-14",
-          "amostra": 1504,
-          "margem": 2.6,
-          "tse": "",
-          "fonte_url": "#cite_note-:14-31"
+          "fonte_url": "https://pt.wikipedia.org/wiki/Correio_do_Povo"
         }
       ],
       "fonte": "Wikipédia em português — pesquisas estaduais de 2026",
-      "fonte_url": "#cite_note-17"
+      "fonte_url": "https://pt.wikipedia.org/wiki/TV_Anhanguera_Palmas"
     }
   },
   "cobertura": {

@@ -1,8 +1,8 @@
 {
-  "ultima_execucao": "2026-12-14T02:26:31.032Z",
+  "ultima_execucao": "2026-12-15T08:35:49.754Z",
   "paginas_tentadas": 27,
-  "pesquisas_extraidas_brutas": 803,
-  "pesquisas_usadas": 803,
+  "pesquisas_extraidas_brutas": 802,
+  "pesquisas_usadas": 802,
   "estados_com_agregado": 21,
   "nomes_excluidos": [],
   "cenarios_por_estado": {
@@ -599,46 +599,10 @@
     "TO": [
       {
         "candidatos": [
-          "Ataídes Oliveira",
           "Laurez Moreira",
           "Professora Dorinha"
         ],
-        "pesquisas": 27
-      },
-      {
-        "candidatos": [
-          "Laurez Moreira",
-          "Professora Dorinha"
-        ],
-        "pesquisas": 2
-      },
-      {
-        "candidatos": [
-          "Amélio Cayres",
-          "Ataídes Oliveira",
-          "Laurez Moreira",
-          "Professora Dorinha"
-        ],
-        "pesquisas": 2
-      },
-      {
-        "candidatos": [
-          "Amélio Cayres",
-          "Ataídes Oliveira",
-          "Carlos Amastha",
-          "Laurez Moreira",
-          "Professora Dorinha"
-        ],
-        "pesquisas": 1
-      },
-      {
-        "candidatos": [
-          "Ataídes Oliveira",
-          "Carlos Amastha",
-          "Laurez Moreira",
-          "Professora Dorinha"
-        ],
-        "pesquisas": 1
+        "pesquisas": 33
       }
     ]
   },
@@ -802,7 +766,7 @@
     "TO": {
       "title": "Pesquisas eleitorais para a eleição estadual de 2026 no Tocantins",
       "status": "ok",
-      "pesquisas": 34,
+      "pesquisas": 33,
       "url": "https://pt.wikipedia.org/wiki/Pesquisas_eleitorais_para_a_elei%C3%A7%C3%A3o_estadual_de_2026_no_Tocantins"
     }
   },
