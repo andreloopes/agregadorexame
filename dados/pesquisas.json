@@ -1,10 +1,95 @@
 {
-  "atualizado_em": "2026-12-15T08:35:14.505Z",
+  "atualizado_em": "2026-12-16T05:00:12.114Z",
   "fonte": "https://pt.wikipedia.org/wiki/Pesquisas_de_opini%C3%A3o_para_a_elei%C3%A7%C3%A3o_presidencial_no_Brasil_em_2026",
   "revisao_mediawiki": null,
-  "total_extraido": 437,
+  "total_extraido": 440,
   "observacao": "Compilação automatizada de tabelas públicas. Antes de publicar uma informação específica, confira a pesquisa original.",
   "pesquisas": [
+    {
+      "institute": "Real Time Big Data",
+      "collection_date": "2026-12-16",
+      "sample_size": 3300,
+      "margin_error": 2,
+      "tse_registration": "",
+      "source_url": "https://pt.wikipedia.org/wiki/Pesquisas_de_opini%C3%A3o_para_a_elei%C3%A7%C3%A3o_presidencial_no_Brasil_em_2026#cite_note-319",
+      "month_section": "Março",
+      "candidates": {
+        "Tarcísio de Freitas": 26,
+        "Lula": 35,
+        "Romeu Zema": 5,
+        "Ronaldo Caiado": 6,
+        "Renan Santos": 1,
+        "Rebelo": 2
+      },
+      "parties": {
+        "Tarcísio de Freitas": "Republicanos",
+        "Lula": "PT",
+        "Romeu Zema": "Novo",
+        "Ronaldo Caiado": "PSD",
+        "Renan Santos": "Missão",
+        "Rebelo": ""
+      },
+      "others": null,
+      "undecided": 25
+    },
+    {
+      "institute": "Real Time Big Data",
+      "collection_date": "2026-12-16",
+      "sample_size": 3300,
+      "margin_error": 2,
+      "tse_registration": "",
+      "source_url": "https://pt.wikipedia.org/wiki/Pesquisas_de_opini%C3%A3o_para_a_elei%C3%A7%C3%A3o_presidencial_no_Brasil_em_2026#cite_note-319",
+      "month_section": "Março",
+      "candidates": {
+        "Flávio Bolsonaro": 20,
+        "Lula": 35,
+        "Leite": 7,
+        "Romeu Zema": 6,
+        "Ronaldo Caiado": 5,
+        "Renan Santos": 1,
+        "Rebelo": 1
+      },
+      "parties": {
+        "Flávio Bolsonaro": "PL",
+        "Lula": "PT",
+        "Leite": "",
+        "Romeu Zema": "Novo",
+        "Ronaldo Caiado": "PSD",
+        "Renan Santos": "Missão",
+        "Rebelo": ""
+      },
+      "others": null,
+      "undecided": 25
+    },
+    {
+      "institute": "Real Time Big Data",
+      "collection_date": "2026-12-16",
+      "sample_size": 3300,
+      "margin_error": 2,
+      "tse_registration": "",
+      "source_url": "https://pt.wikipedia.org/wiki/Pesquisas_de_opini%C3%A3o_para_a_elei%C3%A7%C3%A3o_presidencial_no_Brasil_em_2026#cite_note-319",
+      "month_section": "Março",
+      "candidates": {
+        "Flávio Bolsonaro": 17,
+        "Lula": 35,
+        "Ratinho Júnior": 12,
+        "Romeu Zema": 5,
+        "Ronaldo Caiado": 5,
+        "Renan Santos": 1,
+        "Rebelo": 1
+      },
+      "parties": {
+        "Flávio Bolsonaro": "PL",
+        "Lula": "PT",
+        "Ratinho Júnior": "PSD",
+        "Romeu Zema": "Novo",
+        "Ronaldo Caiado": "PSD",
+        "Renan Santos": "Missão",
+        "Rebelo": ""
+      },
+      "others": null,
+      "undecided": 24
+    },
     {
       "institute": "AtlasIntel",
       "collection_date": "2026-12-15",
