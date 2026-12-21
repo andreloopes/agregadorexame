@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-20",
+  "atualizado_em": "2026-12-21",
   "estados": {
     "AC": {
       "uf": "AC",
@@ -516,6 +516,92 @@
       ],
       "fonte": "Wikipédia em português — pesquisas estaduais de 2026",
       "fonte_url": "https://pt.wikipedia.org/wiki/Quaest"
+    },
+    "ES": {
+      "uf": "ES",
+      "estado": "Espírito Santo",
+      "cenario": "Governador · 1º turno",
+      "corte": "2026-10-03",
+      "pesquisas_no_calculo": 20,
+      "metodologia": "Média ponderada por recência e tamanho da amostra; cenários incompatíveis não são misturados.",
+      "candidatos": [
+        {
+          "nome": "Lorenzo Pazolini",
+          "partido": "Republicanos",
+          "media": 35.5,
+          "ic_min": 33.1,
+          "ic_max": 37.9,
+          "pesquisas": 20
+        },
+        {
+          "nome": "Ricardo Ferraço",
+          "partido": "MDB",
+          "media": 35.1,
+          "ic_min": 32.5,
+          "ic_max": 37.8,
+          "pesquisas": 20
+        },
+        {
+          "nome": "Helder Salomão",
+          "partido": "PT",
+          "media": 12.4,
+          "ic_min": 10.3,
+          "ic_max": 14.5,
+          "pesquisas": 20
+        }
+      ],
+      "ultimas_pesquisas": [
+        {
+          "instituto": "TV Gazeta / Quaest",
+          "coleta": "2026-10-03",
+          "amostra": 1800,
+          "margem": 2,
+          "tse": "",
+          "fonte_url": "https://pt.wikipedia.org/wiki/TV_Gazeta_Vit%C3%B3ria"
+        },
+        {
+          "instituto": "ES Hoje/Perfil",
+          "coleta": "2026-10-02",
+          "amostra": 1800,
+          "margem": 2.31,
+          "tse": "",
+          "fonte_url": "#cite_note-:20-18"
+        },
+        {
+          "instituto": "AtlasIntel",
+          "coleta": "2026-10-02",
+          "amostra": 1200,
+          "margem": 3,
+          "tse": "",
+          "fonte_url": "https://pt.wikipedia.org/wiki/AtlasIntel"
+        },
+        {
+          "instituto": "Real Time Big Data",
+          "coleta": "2026-09-29",
+          "amostra": 1600,
+          "margem": 2,
+          "tse": "",
+          "fonte_url": "#cite_note-:18-22"
+        },
+        {
+          "instituto": "ES Hoje/Perfil",
+          "coleta": "2026-09-24",
+          "amostra": 1800,
+          "margem": 2.31,
+          "tse": "",
+          "fonte_url": "#cite_note-:17-24"
+        },
+        {
+          "instituto": "TV Gazeta / Quaest",
+          "coleta": "2026-09-24",
+          "amostra": 804,
+          "margem": 3,
+          "tse": "",
+          "fonte_url": "https://pt.wikipedia.org/wiki/TV_Gazeta_Vit%C3%B3ria"
+        }
+      ],
+      "fonte": "Wikipédia em português — pesquisas estaduais de 2026",
+      "fonte_url": "https://pt.wikipedia.org/wiki/TV_Gazeta_Vit%C3%B3ria"
     },
     "GO": {
       "uf": "GO",
@@ -1825,7 +1911,7 @@
     }
   },
   "cobertura": {
-    "com_agregado": 21,
+    "com_agregado": 22,
     "total_ufs": 27
   },
   "metodologia": "Cada estado é calculado separadamente. Pesquisas recentes e amostras maiores recebem mais peso; cenários incompatíveis não são misturados."

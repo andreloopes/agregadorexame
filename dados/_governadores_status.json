@@ -1,9 +1,9 @@
 {
-  "ultima_execucao": "2026-12-20T16:05:57.939Z",
+  "ultima_execucao": "2026-12-21T20:11:53.417Z",
   "paginas_tentadas": 27,
-  "pesquisas_extraidas_brutas": 802,
-  "pesquisas_usadas": 802,
-  "estados_com_agregado": 21,
+  "pesquisas_extraidas_brutas": 852,
+  "pesquisas_usadas": 852,
+  "estados_com_agregado": 22,
   "nomes_excluidos": [],
   "cenarios_por_estado": {
     "AC": [
@@ -156,6 +156,50 @@
           "Leandro Grass"
         ],
         "pesquisas": 1
+      }
+    ],
+    "ES": [
+      {
+        "candidatos": [
+          "Helder Salomão",
+          "Lorenzo Pazolini",
+          "Ricardo Ferraço"
+        ],
+        "pesquisas": 29
+      },
+      {
+        "candidatos": [
+          "Helder Salomão",
+          "Lorenzo Pazolini",
+          "Magno Malta",
+          "Ricardo Ferraço"
+        ],
+        "pesquisas": 13
+      },
+      {
+        "candidatos": [
+          "Helder Salomão",
+          "Magno Malta",
+          "Ricardo Ferraço"
+        ],
+        "pesquisas": 3
+      },
+      {
+        "candidatos": [
+          "Arnaldinho Borgo",
+          "Helder Salomão",
+          "Ricardo Ferraço"
+        ],
+        "pesquisas": 2
+      },
+      {
+        "candidatos": [
+          "Arnaldinho Borgo",
+          "Helder Salomão",
+          "Magno Malta",
+          "Ricardo Ferraço"
+        ],
+        "pesquisas": 2
       }
     ],
     "GO": [
@@ -651,8 +695,8 @@
     },
     "ES": {
       "title": "Pesquisas eleitorais para a eleição estadual de 2026 no Espírito Santo",
-      "status": "sem_pesquisas_validas",
-      "pesquisas": 0,
+      "status": "ok",
+      "pesquisas": 50,
       "url": "https://pt.wikipedia.org/wiki/Pesquisas_eleitorais_para_a_elei%C3%A7%C3%A3o_estadual_de_2026_no_Esp%C3%ADrito_Santo"
     },
     "GO": {
