@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-30",
+  "atualizado_em": "2026-12-31",
   "corte": "2026-12-22",
-  "cenario": "Brasil (nacional) — 1º turno · Lula | Renan Santos | Romeu Zema | Ronaldo Caiado",
-  "criterio_cenario": "grupo mais frequente entre os candidatos centrais (Lula, Ronaldo Caiado, Romeu Zema, Renan Santos)",
-  "pesquisas_no_calculo": 24,
-  "indecisos": 12.294,
+  "cenario": "Brasil (nacional) — 1º turno · Lula | Romeu Zema | Ronaldo Caiado",
+  "criterio_cenario": "grupo mais frequente entre os candidatos centrais (Lula, Ratinho Júnior, Ronaldo Caiado, Romeu Zema)",
+  "pesquisas_no_calculo": 16,
+  "indecisos": 17.069,
   "fonte": "Wikipédia em português — pesquisas presidenciais de 2026",
   "fonte_url": "https://pt.wikipedia.org/wiki/Pesquisas_de_opini%C3%A3o_para_a_elei%C3%A7%C3%A3o_presidencial_no_Brasil_em_2026",
   "licenca_dados": "CC BY-SA — preservar atribuição e consultar as fontes originais",
@@ -13,181 +13,171 @@
     {
       "nome": "Lula",
       "partido": "PT",
-      "media": 41.058,
-      "ic_min": 40.581,
-      "ic_max": 41.523,
+      "media": 38.145,
+      "ic_min": 37.552,
+      "ic_max": 38.78,
       "cobertura": 1,
-      "pesquisas_com_candidato": 24,
-      "tendencia_14d": -1.222
+      "pesquisas_com_candidato": 16,
+      "tendencia_14d": -1.595
     },
     {
       "nome": "Flávio Bolsonaro",
       "partido": "PL",
-      "media": 34.064,
-      "ic_min": 33.578,
-      "ic_max": 34.548,
-      "cobertura": 0.833,
-      "pesquisas_com_candidato": 20,
-      "tendencia_14d": -3.466
+      "media": 37.826,
+      "ic_min": 37.128,
+      "ic_max": 38.513,
+      "cobertura": 0.688,
+      "pesquisas_com_candidato": 11,
+      "tendencia_14d": 1.346
     },
     {
       "nome": "Tarcísio de Freitas",
       "partido": "Republicanos",
-      "media": 26,
-      "ic_min": 24.567,
-      "ic_max": 27.505,
-      "cobertura": 0.042,
-      "pesquisas_com_candidato": 1,
-      "tendencia_14d": 0
-    },
-    {
-      "nome": "Michelle Bolsonaro",
-      "partido": "PL",
-      "media": 24.4,
-      "ic_min": 22.625,
-      "ic_max": 26.322,
-      "cobertura": 0.042,
-      "pesquisas_com_candidato": 1,
-      "tendencia_14d": 0
-    },
-    {
-      "nome": "Eduardo",
-      "partido": "",
-      "media": 15,
-      "ic_min": 13.465,
-      "ic_max": 16.59,
-      "cobertura": 0.042,
-      "pesquisas_com_candidato": 1,
-      "tendencia_14d": 0
-    },
-    {
-      "nome": "Ratinho Júnior",
-      "partido": "PSD",
-      "media": 9.063,
-      "ic_min": 8.577,
-      "ic_max": 9.546,
-      "cobertura": 0.208,
-      "pesquisas_com_candidato": 5,
+      "media": 24.597,
+      "ic_min": 23.517,
+      "ic_max": 25.665,
+      "cobertura": 0.188,
+      "pesquisas_com_candidato": 3,
       "tendencia_14d": 0
     },
     {
       "nome": "Gomes",
       "partido": "",
-      "media": 8.472,
-      "ic_min": 7.634,
-      "ic_max": 9.314,
-      "cobertura": 0.125,
+      "media": 10.656,
+      "ic_min": 9.718,
+      "ic_max": 11.558,
+      "cobertura": 0.188,
       "pesquisas_com_candidato": 3,
+      "tendencia_14d": 0
+    },
+    {
+      "nome": "Tebet",
+      "partido": "",
+      "media": 9.5,
+      "ic_min": 8.052,
+      "ic_max": 10.91,
+      "cobertura": 0.063,
+      "pesquisas_com_candidato": 1,
       "tendencia_14d": 0
     },
     {
       "nome": "Ronaldo Caiado",
       "partido": "PSD",
-      "media": 6.56,
-      "ic_min": 6.242,
-      "ic_max": 6.909,
+      "media": 6.399,
+      "ic_min": 5.964,
+      "ic_max": 6.853,
       "cobertura": 1,
-      "pesquisas_com_candidato": 24,
+      "pesquisas_com_candidato": 16,
       "tendencia_14d": 0
     },
     {
       "nome": "Romeu Zema",
       "partido": "Novo",
-      "media": 4.322,
-      "ic_min": 4.046,
-      "ic_max": 4.666,
+      "media": 5.404,
+      "ic_min": 5.01,
+      "ic_max": 5.876,
       "cobertura": 1,
-      "pesquisas_com_candidato": 24,
+      "pesquisas_com_candidato": 16,
       "tendencia_14d": 0
     },
     {
       "nome": "Augusto Cury",
       "partido": "Avante",
-      "media": 3.025,
-      "ic_min": 2.715,
-      "ic_max": 3.373,
-      "cobertura": 0.75,
-      "pesquisas_com_candidato": 18,
-      "tendencia_14d": 0
-    },
-    {
-      "nome": "Renan Santos",
-      "partido": "Missão",
-      "media": 2.383,
-      "ic_min": 2.095,
-      "ic_max": 2.708,
-      "cobertura": 1,
-      "pesquisas_com_candidato": 24,
+      "media": 3.2,
+      "ic_min": 2.802,
+      "ic_max": 3.592,
+      "cobertura": 0.625,
+      "pesquisas_com_candidato": 10,
       "tendencia_14d": 0
     },
     {
       "nome": "Tereza Cristina",
       "partido": "PP",
-      "media": 2,
-      "ic_min": 0.536,
-      "ic_max": 3.386,
-      "cobertura": 0.042,
+      "media": 2.5,
+      "ic_min": 1.047,
+      "ic_max": 3.945,
+      "cobertura": 0.063,
       "pesquisas_com_candidato": 1,
+      "tendencia_14d": 0
+    },
+    {
+      "nome": "Rebelo",
+      "partido": "",
+      "media": 2,
+      "ic_min": 0.731,
+      "ic_max": 3.325,
+      "cobertura": 0.063,
+      "pesquisas_com_candidato": 1,
+      "tendencia_14d": 0
+    },
+    {
+      "nome": "Renan Santos",
+      "partido": "Missão",
+      "media": 1.838,
+      "ic_min": 1.394,
+      "ic_max": 2.385,
+      "cobertura": 0.75,
+      "pesquisas_com_candidato": 12,
       "tendencia_14d": 0
     },
     {
       "nome": "Samara Martins",
       "partido": "UP",
-      "media": 0.351,
-      "ic_min": 0.308,
-      "ic_max": 0.809,
-      "cobertura": 0.708,
-      "pesquisas_com_candidato": 17,
+      "media": 0.327,
+      "ic_min": 0.232,
+      "ic_max": 0.796,
+      "cobertura": 0.563,
+      "pesquisas_com_candidato": 9,
       "tendencia_14d": 0
     },
     {
       "nome": "Rui Costa Pimenta",
       "partido": "PCO",
-      "media": 0.265,
-      "ic_min": 0.277,
-      "ic_max": 0.738,
-      "cobertura": 0.708,
-      "pesquisas_com_candidato": 17,
+      "media": 0.284,
+      "ic_min": 0.228,
+      "ic_max": 0.764,
+      "cobertura": 0.563,
+      "pesquisas_com_candidato": 9,
       "tendencia_14d": 0
     },
     {
       "nome": "Grassi",
       "partido": "",
-      "media": 0.264,
-      "ic_min": 0.264,
-      "ic_max": 0.735,
-      "cobertura": 0.708,
-      "pesquisas_com_candidato": 17,
-      "tendencia_14d": 0
-    },
-    {
-      "nome": "Costa",
-      "partido": "",
-      "media": 0.218,
-      "ic_min": 0.24,
-      "ic_max": 0.696,
-      "cobertura": 0.708,
-      "pesquisas_com_candidato": 17,
+      "media": 0.174,
+      "ic_min": 0.154,
+      "ic_max": 0.67,
+      "cobertura": 0.563,
+      "pesquisas_com_candidato": 9,
       "tendencia_14d": 0
     },
     {
       "nome": "Clariana Barão",
       "partido": "DC",
-      "media": 0.201,
-      "ic_min": 0.223,
-      "ic_max": 0.693,
-      "cobertura": 0.667,
-      "pesquisas_com_candidato": 16,
+      "media": 0.163,
+      "ic_min": 0.148,
+      "ic_max": 0.656,
+      "cobertura": 0.563,
+      "pesquisas_com_candidato": 9,
+      "tendencia_14d": 0
+    },
+    {
+      "nome": "Costa",
+      "partido": "",
+      "media": 0.157,
+      "ic_min": 0.144,
+      "ic_max": 0.649,
+      "cobertura": 0.563,
+      "pesquisas_com_candidato": 9,
       "tendencia_14d": 0
     },
     {
       "nome": "Hertz Dias",
       "partido": "PSTU",
-      "media": 0.191,
-      "ic_min": 0.226,
-      "ic_max": 0.668,
-      "cobertura": 0.708,
-      "pesquisas_com_candidato": 17,
+      "media": 0.154,
+      "ic_min": 0.147,
+      "ic_max": 0.648,
+      "cobertura": 0.563,
+      "pesquisas_com_candidato": 9,
       "tendencia_14d": 0
     }
   ],
@@ -211,31 +201,22 @@
       "url": "https://pt.wikipedia.org/wiki/Pesquisas_de_opini%C3%A3o_para_a_elei%C3%A7%C3%A3o_presidencial_no_Brasil_em_2026#cite_note-319"
     },
     {
-      "instituto": "AtlasIntel",
-      "coleta": "2026-12-15",
+      "instituto": "Apex/Futura",
+      "coleta": "2026-12-09",
       "tse": "",
-      "amostra": 8154,
-      "margem": 1,
-      "tipo": "Intenção de voto estimulada · 1º turno",
-      "url": "https://pt.wikipedia.org/wiki/Pesquisas_de_opini%C3%A3o_para_a_elei%C3%A7%C3%A3o_presidencial_no_Brasil_em_2026#cite_note-:39-317"
-    },
-    {
-      "instituto": "Genial/Quaest",
-      "coleta": "2026-12-14",
-      "tse": "",
-      "amostra": 2004,
+      "amostra": 2001,
       "margem": 2,
       "tipo": "Intenção de voto estimulada · 1º turno",
-      "url": "https://pt.wikipedia.org/wiki/Pesquisas_de_opini%C3%A3o_para_a_elei%C3%A7%C3%A3o_presidencial_no_Brasil_em_2026#cite_note-:38-320"
+      "url": "https://pt.wikipedia.org/wiki/Pesquisas_de_opini%C3%A3o_para_a_elei%C3%A7%C3%A3o_presidencial_no_Brasil_em_2026#cite_note-:37-321"
     },
     {
-      "instituto": "AtlasIntel",
-      "coleta": "2026-11-27",
+      "instituto": "Paraná Pesquisas",
+      "coleta": "2026-11-25",
       "tse": "",
-      "amostra": 5510,
-      "margem": 1,
+      "amostra": 2014,
+      "margem": 2.2,
       "tipo": "Intenção de voto estimulada · 1º turno",
-      "url": "https://pt.wikipedia.org/wiki/Pesquisas_de_opini%C3%A3o_para_a_elei%C3%A7%C3%A3o_presidencial_no_Brasil_em_2026#cite_note-:33-330"
+      "url": "https://pt.wikipedia.org/wiki/Pesquisas_de_opini%C3%A3o_para_a_elei%C3%A7%C3%A3o_presidencial_no_Brasil_em_2026#cite_note-Paraná10-398"
     },
     {
       "instituto": "Genial/Quaest",
@@ -245,6 +226,15 @@
       "margem": 2,
       "tipo": "Intenção de voto estimulada · 1º turno",
       "url": "https://pt.wikipedia.org/wiki/Pesquisas_de_opini%C3%A3o_para_a_elei%C3%A7%C3%A3o_presidencial_no_Brasil_em_2026#cite_note-:31-334"
+    },
+    {
+      "instituto": "Apex/Futura",
+      "coleta": "2026-11-08",
+      "tse": "",
+      "amostra": 2000,
+      "margem": 2.2,
+      "tipo": "Intenção de voto estimulada · 1º turno",
+      "url": "https://pt.wikipedia.org/wiki/Pesquisas_de_opini%C3%A3o_para_a_elei%C3%A7%C3%A3o_presidencial_no_Brasil_em_2026#cite_note-:29-336"
     },
     {
       "instituto": "DataFolha",
@@ -265,5 +255,5 @@
       "url": "https://pt.wikipedia.org/wiki/Quaest"
     }
   ],
-  "_cenario_assinatura": "Lula | Renan Santos | Romeu Zema | Ronaldo Caiado"
+  "_cenario_assinatura": "Lula | Romeu Zema | Ronaldo Caiado"
 }
